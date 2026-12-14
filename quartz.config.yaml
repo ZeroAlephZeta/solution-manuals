@@ -2,3 +2,14 @@ extends: default
 configuration:
   pageTitle: "Solution Manuals"
   baseUrl: zeroalephzeta.github.io/solution-manuals
+plugins:
+  - source: "@quartz-community/recent-notes"
+    enabled: true
+    options:
+      title: "Latest additions"
+      limit: 5
+      showTags: false
+      hideFolderPages: true
+    layout:
+      position: afterBody
+      condition: is-index
