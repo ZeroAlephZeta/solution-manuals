@@ -1,0 +1,4 @@
+extends: default
+configuration:
+  pageTitle: "Solution Manuals"
+  baseUrl: zeroalephzeta.github.io/solution-manuals
