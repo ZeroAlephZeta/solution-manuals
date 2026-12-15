@@ -2,6 +2,13 @@ extends: default
 configuration:
   pageTitle: "Solution Manuals"
   baseUrl: zeroalephzeta.github.io/solution-manuals
+  theme:
+    typography:
+      header: CMU Serif
+      body: CMU Serif
+      code: CMU Typewriter Text
+  fonts:
+    fontOrigin: local
 plugins:
   - source: "@quartz-community/recent-notes"
     enabled: true
@@ -13,3 +20,5 @@ plugins:
     layout:
       position: afterBody
       condition: is-index
+  - source: "@quartz-community/og-image"
+    enabled: false
