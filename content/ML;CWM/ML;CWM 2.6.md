@@ -38,33 +38,7 @@ Complete eqn. 6 by defining $P$, $Q$, and $R$ on the arrows.
 
 Given any commutative diagram of categories and functors
 
-```tikz
-  \usepackage{tikz-cd} 
- \usepackage{amsmath}
-\begin{document}
-  
- \begin{tikzcd}[scale=1.5,transform shape,column sep=7em, row sep=4em,cells={nodes={scale=1.5}},every label/.append style={font=\small},arrows={line width=0.7pt}]
-
-& &	X
-	\arrow[dll,"{P'}"]
-	\arrow[drr,"{Q'}"]
-	\arrow[d,"{R'}"]
-& & \\ 
-
-E
-	\arrow[r]
-& C
-& C^2
-	\arrow[l]
-	\arrow[r]
-& C
-& D
-	\arrow[l]
-
-\end{tikzcd} 
-
-\end{document}
-```
+![[tikz-c3a37a7588a9.svg]]
 
  (bottom row as in eqn. 5), prove that there is a unique functor $L: X\to(T\downarrow S)$ for which $P'=PL$, $Q'=QL$, and $R'=RL$. This describes $(T\downarrow S)$ as a "pull-back".
 

@@ -88,31 +88,7 @@ Consider the category with objects $\langle X, e, t \rangle$, where $X$ is a set
 
 ##### Solution
 
-```tikz
-  \usepackage{tikz-cd} 
- \usepackage{amsmath}
-\begin{document}
-  
- \begin{tikzcd}[scale=1.5,transform shape,column sep=7em, row sep=4em,cells={nodes={scale=1.5}},every label/.append style={font=\small},arrows={line width=0.7pt}]
-
-\{*\}
-		\arrow[dr,"{e'}"]
-		\arrow[d,"{e}"']
-		& \\ 
- X
-	\arrow[r,"f"']
-	\arrow[d,"t"']
-		& Y
-			\arrow[d,"{t'}"]
-		\\
-X
-	\arrow[r,"f"']
-		& Y			
-
-\end{tikzcd} 
-
-\end{document}
-```
+![[tikz-0788ae78ce10.svg]]
 
 From $\langle \omega,0,\sigma \rangle$, there is a unique morphism $f$ to $\langle X,e,t \rangle$. Define this map by $f(0)=e$ and $f(n+1)\coloneqq t(f(n))$ for all $n\in\omega$. This satisfies the criterion of being a morphism in the category. Moreover, if there is another morphism $g: \langle \omega,0,\sigma \rangle\to \langle X,e,t \rangle$ then necessarily $g(0)=e$ and $$  g(n+1)=g(\sigma(n))= t(g(n)).  $$
 Therefore by induction we can show that $f=g$; they are defined by the same recursion. This shows that every $\langle X,e,t \rangle$ in the category has a unique map from $\langle \omega,0,\sigma \rangle$, making it the initial object in the category.

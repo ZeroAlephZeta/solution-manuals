@@ -89,29 +89,7 @@ If $T:A\to D$ is a functor, show that its arrow functions $T_{a,b}: \mathrm{Hom}
 ##### Solution
 
 The functors $A^{\mathrm{op}}\times A\to \mathbf{Set}$ that we consider are $\mathrm{Hom}_{A}(-, -)$ and $\mathrm{Hom}_{D}(T-, T-)$. We want to show that given any $(f^{\mathrm{op}}\times g):(a,b)\to(a',b')$, the following diagram commutes
-```tikz
-\usepackage{tikz-cd}
-\usepackage{amsmath}
-\usepackage{amsfonts}
-\begin{document}
-  
-\begin{tikzcd}[scale=1,transform shape,column sep=7em, row sep=4em,cells={nodes={scale=1}},every label/.append style={font=\small},arrows={line width=0.7pt}]
-
-{\mathrm{Hom}_A (a,b)}
-	\arrow[r,"{\mathrm{Hom}_A(f,g)}"]
-	\arrow[d,"{T_{a,b}}"']
-& {\mathrm{Hom}_A (a',b')}
-	\arrow[d,"{T_{a',b'}}"]
-\\ 
-
-{\mathrm{Hom}_D (Ta, Tb)}
-	\arrow[r,"{\mathrm{Hom}_D (Tf,Tg)}"']
-& {\mathrm{Hom}_D (Ta',Tb')}
-
-\end{tikzcd} 
-
-\end{document}
-```
+![[tikz-48317059ed48.svg]]
 
 
 ---

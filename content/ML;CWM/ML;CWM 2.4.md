@@ -11,29 +11,7 @@ For $R$ a ring, describe $R\text{-}\mathbf{Mod}$ as a full subcategory of the fu
 We interpret $R$ as a monoid with an Abelian operation $+$ on its maps with respect to which composition is bilinear. So every object in the functor category $\mathbf{Ab}^{R}$ is a functor $\mathcal{M}$ (with image $M$ of the single object) that induces (and is uniquely determined by) a monoid homomorphism $\mu: R\to \mathrm{End}_{\mathbf{Ab}} (M)$. That is, for all $r,s\in R$, $\mu_{rs}=\mu_{r}\circ\mu_{s}$ and $\mu_{1}=\mathrm{id}_{M}$ are Abelian endomorphisms of $M$, so for $m,n\in M$, we have $$\mu_{r}(m+n)=\mu_{r}(m)+\mu_{r}(n),$$
 and using the multiplicative notation, (i.e. $rm$ instead of $\mu_{r}(m)$) we see that these conditions are given by $$  1m = m,\quad (rs)m = r(sm),\quad r(m+n)=rm+rn.  $$
 Moreover, the arrows in $\mathbf{Ab}^{R}$ are natural transformations, say $\varphi: \mathcal{M}\Rightarrow \mathcal{N}$, (functors with images $M$ and $N$) that induce (and are uniquely determined by) Abelian homomorphisms $\varphi: M\to N$ such that for all $r\in R$, the following diagram in $\mathbf{Ab}$ commutes:
-```tikz
-\usepackage{tikz-cd}
-\usepackage{amsmath}
-\usepackage{amsfonts}
-\begin{document}
-  
-\begin{tikzcd}[scale=1.5,transform shape,column sep=7em, row sep=4em,cells={nodes={scale=1.5}},every label/.append style={font=\small},arrows={line width=0.7pt}]
-
-M
-	\arrow[r,"\varphi"]
-	\arrow[d,"\mathcal{M}(r)"']
-& N 
-	\arrow[d,"\mathcal{N}(r)"]
-\\ 
-
-M
-	\arrow[r,"\varphi"']
-& N
-
-\end{tikzcd} 
-
-\end{document}
-```
+![[tikz-2091aecbcd27.svg]]
 That is, for any $m\in M$, (using multiplicative notation) $\varphi(rm)=r\varphi(m)$.
 
 Any $R$-module $M$ consists of an Abelian group $M$ with a ring homomorphism (hence a monoid homomorphism) $R\to \mathrm{End}_{\mathbf{Ab}} (M)$. This uniquely determines a unique functor $\mathcal{M}\in \mathbf{Ab}^{R}$, and any $R$-module homomorphism ($R$-linear map) $\varphi:M\to N$ determines a unique natural transformation $\varphi: \mathcal{M}\Rightarrow\mathcal{N}$ between the respective functors. This unique determinacy gives us a faithful functor injecting $R\text{-}\mathbf{Mod}$ into $\mathbf{Ab}^{R}$. This functor is full as well, because if $\mathcal{M},\mathcal{N}\in \mathbf{Ab}^{R}$ are induced by $M,N\in R\text{-}\mathbf{Mod}$, then any natural transformation $\varphi:\mathcal{M}\Rightarrow \mathcal{N}$ gives us a unique $R$-linear map $\varphi:M\to N$, and this module homomorphism again induces the same natural transformation $\varphi$. Therefore $R\text{-}\mathbf{Mod}$ admits a fully faithful functor (i.e. an embedding) into $\mathbf{Ab}^{R}$, hence can be seen as a full subcategory.
@@ -103,91 +81,11 @@ Given categories $B$, $C$, and the functor category $B^{\mathbf{2}}$, show that 
 ##### Solution
 
 The objects of $B^{\mathbf{2}}$ are $f:b\to b'$, arrows in $B$ and an arrow $\alpha: f\to g$ is a pair of arrows $(\alpha_{1},\alpha_{2})$ in $B$ such that $\alpha_{2}f=g\alpha_{1}$. Consider any functor $H: C\to B^{\mathbf{2}}$. We have an object mapping $H:c\mapsto f$, and for any $x: c\to c'$ in $C$, we have $Hx: Hc\to Hc'$ being a pair of two arrows $(y_{1},y_{2})$. 
-```tikz
-\usepackage{tikz-cd}
-\usepackage{amsmath}
-\usepackage{amsfonts}
-\begin{document}
-  
-\begin{tikzcd}[scale=1.5,transform shape,column sep=7em, row sep=4em,cells={nodes={scale=1.5}},every label/.append style={font=\small},arrows={line width=0.7pt}]
-
-\mathrm{dom}(Hc)
-	\arrow[r,"Hc"]
-	\arrow[d,"(Hx)_1"']
-& \mathrm{cod}(Hc)
-	\arrow[d,"(Hx)_2"]
-\\ 
-
-\mathrm{dom}(Hc')
-	\arrow[r,"Hc'"']
-& \mathrm{cod}(Hc')
-
-\end{tikzcd} 
-
-\end{document}
-```
+![[tikz-e88179aae34d.svg]]
 Consider the functors $\mathrm{dom}(H-)$ and $\mathrm{cod}(H-)$ from $C$ to $B$, and the natural transformation $H$ between them. Then we see that for $x: c\to c'$ and $y:c'\to c''$. the square below commutes, so both of these functors are indeed functorial, and for any $x:c\to c'$. the square above commutes, so $H$ can be regarded as a natural transformation $H: \mathrm{dom}(H-)\Rightarrow \mathrm{cod}(H-)$.
-```tikz
-\usepackage{tikz-cd}
-\usepackage{amsmath}
-\usepackage{amsfonts}
-\begin{document}
-  
-\begin{tikzcd}[scale=1.5,transform shape,column sep=7em, row sep=4em,cells={nodes={scale=1.5}},every label/.append style={font=\small},arrows={line width=0.7pt}]
-
-\mathrm{dom}(Hc)
-	\arrow[r,"Hc"]
-	\arrow[d,"(Hx)_1"']
-& \mathrm{cod}(Hc)
-	\arrow[d,"(Hx)_2"]
-\\ 
-
-\mathrm{dom}(Hc')
-	\arrow[r,"Hc'"]
-	\arrow[d,"(Hy)_1"']
-& \mathrm{cod}(Hc')
-	\arrow[d,"(Hy)_2"]
-\\ 
-
-\mathrm{dom}(Hc'')
-	\arrow[r,"Hc''"']
-& \mathrm{cod}(Hc'')
-
-\end{tikzcd} 
-
-\end{document}
-```
+![[tikz-200c3f592e18.svg]]
 Moreover, for given any triplet $(S,T,\tau)$ of functors $S,T: C\to B$ and natural transforamtion $\tau: S\Rightarrow T$, we can form the functor $H:C \to B^{\mathbf{2}}$ such that for any object $c$ in $C$, we have $Hc\coloneqq \tau_{c}$ and for any arrow $f: c\to c'$ in $C$, we have $Hf\coloneqq(Sf,Tf)$. This defines a functor $H:C\to B^{\mathbf{2}}$ since $S,T$ are functorial and $\tau$ is natural, so all required diagrams commute:
-```tikz
-\usepackage{tikz-cd}
-\usepackage{amsmath}
-\usepackage{amsfonts}
-\begin{document}
-  
-\begin{tikzcd}[scale=1.5,transform shape,column sep=7em, row sep=4em,cells={nodes={scale=1.5}},every label/.append style={font=\small},arrows={line width=0.7pt}]
-
-Sc
-	\arrow[r,"\tau_c"]
-	\arrow[d,"Sf"']
-& Tc
-	\arrow[d,"Tf"]
-\\ 
-
-Sc'
-	\arrow[r,"\tau_{c'}"]
-	\arrow[d,"Sg"']
-& Tc'
-	\arrow[d,"Tg"]
-\\ 
-
-Sc''
-	\arrow[r,"\tau_{c''}"']
-& Tc''
-
-\end{tikzcd} 
-
-\end{document}
-```
+![[tikz-9b7e52ac104a.svg]]
  It can be easily seen that these mappings $H\mapsto(\mathrm{dom}(H-),\mathrm{cod}(H-),H)$ and $(S,T,\tau)\mapsto H$ are inverses of each other, hence bijections.
 
 ---

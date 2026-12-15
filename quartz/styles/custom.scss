@@ -50,3 +50,14 @@ body[data-slug="index"] .transclude {
   font-display: swap;
   src: url("./static/fonts/cmu-typewriter-text-500-italic.woff2") format("woff2");
 }
+
+/* TikZ diagrams */
+img[src*="/_tikz/"] {
+  display: block;
+  margin: 1.5rem auto;
+  max-width: 100%;
+  height: auto;
+}
+:root[saved-theme="dark"] img[src*="/_tikz/"] {
+  filter: invert(1);
+}
