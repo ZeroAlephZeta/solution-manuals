@@ -7,6 +7,22 @@ configuration:
       header: CMU Serif
       body: CMU Serif
       code: CMU Typewriter Text
+    colors:
+      darkMode:
+        light: "#000000"
+        lightgray: "#1c1c1c"
+        gray: "#555555"
+        darkgray: "#dcdcdc"
+        dark: "#f2f2f2"
+        secondary: "#f97b7b"
+        tertiary: "#ffa0a0"
+        highlight: "rgba(249, 123, 123, 0.12)"
+        textHighlight: "rgba(249, 123, 123, 0.35)"
+      lightMode:
+        secondary: "#c23b3b"
+        tertiary: "#e05a5a"
+        highlight: "rgba(194, 59, 59, 0.10)"
+        textHighlight: "rgba(249, 123, 123, 0.40)"
   fonts:
     fontOrigin: local
 plugins:

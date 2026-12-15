@@ -61,3 +61,33 @@ img[src*="/_tikz/"] {
 :root[saved-theme="dark"] img[src*="/_tikz/"] {
   filter: invert(1);
 }
+
+/* Links (dark mode), adapted from my Obsidian snippet */
+:root[saved-theme="dark"] article {
+  a.internal,
+  a[data-footnote-ref],
+  a[data-footnote-backref],
+  a[href^="#user-content-fn"] {
+    color: rgb(255, 87, 98);
+    text-decoration: none;
+    font-weight: normal;
+    background-color: transparent;
+    padding: 0;
+    border-radius: 0;
+  }
+
+  a.external {
+    color: rgb(105, 232, 255);
+    text-decoration: none;
+    font-weight: normal;
+
+    .external-icon path {
+      fill: rgb(105, 232, 255);
+    }
+  }
+
+  a.internal:hover,
+  a.external:hover {
+    color: rgb(160, 240, 255) !important;
+  }
+}
